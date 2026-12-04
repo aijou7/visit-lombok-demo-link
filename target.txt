@@ -1,1 +1,1 @@
-https://uri-piece-foundation-fiction.trycloudflare.com/
+https://api.trycloudflare.com/
